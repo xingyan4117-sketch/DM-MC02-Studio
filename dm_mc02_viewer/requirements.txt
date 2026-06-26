@@ -1,0 +1,6 @@
+# DM-MC02 Studio 依赖
+pyside6>=6.5.0
+pyqtgraph>=0.13.0
+pyserial>=3.5
+numpy>=1.24.0
+pyinstaller>=6.0.0

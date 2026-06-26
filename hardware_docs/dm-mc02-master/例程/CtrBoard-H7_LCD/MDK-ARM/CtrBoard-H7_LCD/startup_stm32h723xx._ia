@@ -1,0 +1,5 @@
+--cpu Cortex-M7.fp.dp -g --apcs=interwork 
+-I F:\desk\ÔÆÌ¨\dm-mc02-master\dm-mc02-master\Àý³Ì\CtrBoard-H7_LCD\MDK-ARM\RTE
+-I D:\keli5\ARM\PACK\ARM\CMSIS\5.2.0\CMSIS\Include
+--pd "__UVISION_VERSION SETA 515" --pd "_RTE_ SETA 1" --pd "STM32H723xx SETA 1"
+--list startup_stm32h723xx.lst --xref -o ctrboard-h7_lcd\startup_stm32h723xx.o --depend ctrboard-h7_lcd\startup_stm32h723xx.d "startup_stm32h723xx.s"

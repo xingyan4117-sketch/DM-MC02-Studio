@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# DM-MC02 Studio generated app artifacts
+dm_mc02_viewer/venv/
+dm_mc02_viewer/build/
+dm_mc02_viewer/dist/
+dm_mc02_viewer/installer_output/
+dm_mc02_viewer/smoke_install/
+dm_mc02_viewer/tools/
+
+# Local temporary folders
+.git_test_write/
+tmp/
+temp/
+
